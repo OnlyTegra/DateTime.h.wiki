@@ -4,6 +4,8 @@ Benvenuto nella bacheca del mio repo
   - Integrare la conversione con la libreria TryParse.h
 
 # TODO
+  - Aggiungere funzione CompareTo
+
 
 # IN PROGRESS
  nulla al momento
