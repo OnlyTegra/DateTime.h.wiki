@@ -11,5 +11,7 @@ Benvenuto nella bacheca del mio repo
  nulla al momento
 # FATTO
  aggiunta della conversione in stringa
+ aggiunta del metodo isleapYear
+
 
 Si accettano consigli nella scheda Issues!
